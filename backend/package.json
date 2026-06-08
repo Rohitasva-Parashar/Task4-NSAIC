@@ -9,6 +9,7 @@
   },
   "scripts": {
     "setup": "node setup.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "npm run setup && node --test server.test.js"
   }
 }
